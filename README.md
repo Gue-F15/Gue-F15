@@ -1,4 +1,4 @@
-![Banner](./banner.png)
+![Banner](./welcome-banner.png)
 
 Nursing student by day, breaking binaries and chasing flags after hours. Focused on **Digital Forensics (DFIR)**, **Reverse Engineering**, and **Penetration Testing**.
 
