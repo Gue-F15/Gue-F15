@@ -29,4 +29,3 @@ Currently **#70** on the leaderboard (`14,735` pts · `79` solved challenges).
 
 - **Discord Server (GueX studio):** [discord.gg/Tt7uEydg7R](https://discord.gg/Tt7uEydg7R)
 - **Discord Handle:** `Fzrawy`
-- **Open Source:** [`human-craft`](https://github.com/Gue-F15/human-craft-) — *Anti-slop specification for UI, motion, Premiere montage & code*
