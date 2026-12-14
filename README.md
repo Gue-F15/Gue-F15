@@ -25,7 +25,7 @@ Currently **#70** on the leaderboard (`14,735` pts · `79` solved challenges).
 
 ---
 
-### Community & Links
+### Community & About
 
 - **Discord Server (GueX studio):** [discord.gg/Tt7uEydg7R](https://discord.gg/Tt7uEydg7R)
 - **Discord Handle:** `Fzrawy`
