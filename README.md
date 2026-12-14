@@ -6,7 +6,7 @@ Nursing student by day, breaking binaries and chasing flags after hours. Focused
 
 ### FlagYard
 
-Currently **#70** on the leaderboard (`Guru` — `14,735` pts · `79` solved challenges).
+Currently **#70** on the leaderboard (`14,735` pts · `79` solved challenges).
 
 ![FlagYard Competitive Standings](./flagyard-showcase.png)
 
